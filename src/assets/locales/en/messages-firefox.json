@@ -1,4 +1,9 @@
 {
+  "extensionName": {
+    "message": "search-by-image-contentmenufix",
+    "description": "Name of the extension."
+  },
+
   "menuItemTitle_allEngines": {
     "message": "All Search Engines",
     "description": "Title of the menu item."

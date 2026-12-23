@@ -712,7 +712,7 @@ const chromeMobileUA =
 
 const chromeSbiSrc = 'Google Chrome 110.0.5481.78 (Official) Windows';
 
-const supportUrl = 'https://github.com/dessant/search-by-image/issues';
+const supportUrl = 'https://github.com/smbd/search-by-image/issues';
 
 const shareBridgeUrl = 'https://searchbyimage.vapps.dev/share';
 

@@ -305,8 +305,13 @@ function build(done) {
 function zip(done) {
   checkEnv(done);
 
+  const artifactName =
+    targetEnv === 'firefox'
+      ? `search-by-image-contentmenufix-${appVersion}-${targetEnv}.xpi`
+      : `{name}-{version}-${targetEnv}.zip`;
+
   exec(
-    `web-ext build -s dist/${targetEnv} -a artifacts/${targetEnv} -n "{name}-{version}-${targetEnv}.zip" --overwrite-dest`,
+    `web-ext build -s dist/${targetEnv} -a artifacts/${targetEnv} -n "${artifactName}" --overwrite-dest`,
     function (err, stdout, stderr) {
       console.log(stdout);
       console.log(stderr);

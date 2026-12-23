@@ -3,13 +3,13 @@
   "version": "8.5.4",
   "author": "Armin Sebastian",
   "license": "GPL-3.0-only",
-  "homepage": "https://github.com/dessant/search-by-image",
+  "homepage": "https://github.com/smbd/search-by-image",
   "repository": {
-    "url": "git+https://github.com/dessant/search-by-image.git",
+    "url": "git+https://github.com/smbd/search-by-image.git",
     "type": "git"
   },
   "bugs": {
-    "url": "https://github.com/dessant/search-by-image/issues"
+    "url": "https://github.com/smbd/search-by-image/issues"
   },
   "type": "module",
   "scripts": {
