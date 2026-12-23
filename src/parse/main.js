@@ -333,7 +333,8 @@ function getShadowRoot(node) {
   try {
     return (
       // Throws exception on unsupported shadow host
-      chrome.dom?.openOrClosedShadowRoot(node) ||
+      (process.env.TARGET_ENV !== 'firefox' &&
+        chrome.dom?.openOrClosedShadowRoot(node)) ||
       node.openOrClosedShadowRoot ||
       node.shadowRoot
     );

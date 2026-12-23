@@ -508,19 +508,10 @@ async function getMenuItems() {
 
   const options = await storage.get(optionKeys);
 
-  const contexts = [
-    'audio',
-    'editable',
-    'frame',
-    'image',
-    'link',
-    'selection',
-    'video'
-  ];
-  if (env.isFirefox) {
-    contexts.push('password');
-  }
-  if (!env.isAndroid) {
+  const contexts = env.isFirefox
+    ? ['image']
+    : ['audio', 'editable', 'frame', 'image', 'link', 'selection', 'video'];
+  if (!env.isFirefox && !env.isAndroid) {
     contexts.push('page');
   }
 
@@ -1791,7 +1782,7 @@ function addContextMenuListener() {
 }
 
 function addActionListener() {
-  if (mv3) {
+  if (process.env.MV3 === 'true') {
     browser.action.onClicked.addListener(onActionButtonClick);
   } else {
     browser.browserAction.onClicked.addListener(onActionButtonClick);

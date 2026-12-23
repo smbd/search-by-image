@@ -193,6 +193,13 @@ export default async function (env, argv) {
       ]
     },
     resolve: {
+      alias: {
+        // Vue single-file components are compiled by vue-loader.
+        'vue$': path.resolve(
+          __dirname,
+          'node_modules/vue/dist/vue.runtime.esm-bundler.js'
+        )
+      },
       modules: [path.resolve(__dirname, 'src'), 'node_modules'],
       extensions: ['.js', '.json', '.css', '.scss', '.vue'],
       fallback: {fs: false}

@@ -7,8 +7,8 @@ Opera >= 109
 Edge >= 123
 
 [firefox]
-Firefox >= 115
-FirefoxAndroid >= 115
+Firefox >= 140
+FirefoxAndroid >= 142
 
 [opera]
 Opera >= 109
