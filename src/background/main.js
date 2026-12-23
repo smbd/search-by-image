@@ -1791,7 +1791,7 @@ function addContextMenuListener() {
 }
 
 function addActionListener() {
-  if (mv3) {
+  if (process.env.MV3 === 'true') {
     browser.action.onClicked.addListener(onActionButtonClick);
   } else {
     browser.browserAction.onClicked.addListener(onActionButtonClick);
