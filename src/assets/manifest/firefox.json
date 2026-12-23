@@ -10,6 +10,9 @@
   "browser_specific_settings": {
     "gecko": {
       "id": "{292bd314-84c1-4ef5-9535-6e2abb43a542}",
+      "data_collection_permissions": {
+        "required": ["websiteContent"]
+      },
       "strict_min_version": "115.0"
     },
     "gecko_android": {
